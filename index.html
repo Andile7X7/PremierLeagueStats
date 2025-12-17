@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier League Stats</title>
+    <link rel="stylesheet" href="index.css">
+  
+</head>
+<body>
+    <div class="Wrapper">
+            <div class="Menu">
+                <span id="MenuText">≔ Close Menu</span>
+            </div>
+        <div class="LoadingScreen">
+            <div class="LoadingContent">
+                <div class="ImageWrapper">
+                    
+                </div>
+                <span>Loading Data...</span>
+            </div>
+        </div>
+
+        <div class="Header">
+        <img src="Premier-League-Symbol.png" alt="Premier League Logo">
+        <span id="Heading">Premier League Stats</span>
+        </div>
+        <div class="TeamSelected">
+        <span id="TeamSelected">Team Selected: </span>
+        </div>
+        <div class="SideBar">
+            <form id="Form">
+                <p>Choose your team</p>
+                
+
+            </form>    
+            <button id="SelectTeam">Submit</button>
+            <form class="Form2">
+                <label for="Compare">Compare 2 Teams</label>
+                <select name="team1" id="Compare1">
+                </select>
+                <select name="team2" id="Compare2">
+                </select>
+                <input type="submit" value="submit" id="CompareSubmit">
+            </form>
+        </div>
+        <div class="Main">
+            <div class="Section1">
+                <canvas id="Chart1">
+
+                </canvas>
+            </div>
+            <div class="Section2">
+                <canvas id="Chart2">
+
+                </canvas>
+            </div>
+            <div class="Section3">
+                <canvas id="Chart3">
+
+                </canvas>
+            </div>
+            <div class="Section4">
+                <canvas id="Chart4">
+
+                </canvas>
+            </div>
+            <div class="Circle"></div>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
